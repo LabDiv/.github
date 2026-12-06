@@ -1,2 +1,0 @@
-# .github
-LabDiv organization profile
