@@ -1,13 +1,33 @@
-## LabDiv — Cloud & AI Unit Economics
+LabDiv: Cloud and AI Unit Economics
 
-Independent pricing benchmarks and zero-dependency, client-side TCO calculators for engineering teams, founders, and FinOps practitioners.
+Independent pricing datasets and zero-dependency, client-side utilities for engineering teams, founders, and FinOps practitioners auditing cloud, AI inference, and automation spend.
 
-- **Live Lab & Calculators:** https://labdiv.com
-- **Zero-Trust Architecture:** All billing & CSV/JSON audits execute 100% locally in your browser. Zero bytes uploaded.
-- **Radical Disclosure:** Open pricing data and verifiable math. Public repositories stay MIT-licensed.
+Live Lab and Utilities: https://labdiv.com
+Zero-Trust Execution: All TCO models and local CSV/JSON log audits run 100% client-side in your browser. Zero bytes transmitted.
+Open-Source Architecture: Public datasets and schemas are licensed under MIT for community auditing.
 
-### Public Datasets
-- `labdiv/pricing-benchmarks` — Verified SaaS, automation, and cloud infrastructure pricing tiers (`JSON`) + silent price-change logs.
+Unit-Economics Utilities Roadmap
 
-### Contributing
-Spotted a vendor pricing change or hidden tier limit? Open a Pull Request in `pricing-benchmarks` with a link to the official vendor pricing page.
+Workflow Automation TCO Estimator
+Multi-step and retry overhead modeling across Zapier, Make.com, and self-hosted n8n.
+
+AI Agent Token Amplifier
+Context window growth, prompt caching, and multi-turn LLM token inflation estimator.
+
+Dedicated GPU vs. API Break-Even
+Throughput threshold modeling between serverless token APIs and dedicated GPU instances.
+
+Cloud Egress Tax Inspector
+Data transfer fee modeling across AWS, GCP, and zero-egress object storage providers.
+
+SaaS Seat-Tax Matrix
+Per-seat SaaS subscription costs vs. self-hosted open-source alternatives.
+
+Public Repositories
+
+labdiv/pricing-benchmarks (https://github.com/LabDiv/pricing-benchmarks)
+Open-source pricing datasets (JSON) and metering diffs across AI, cloud, and automation vendors.
+
+Contributing
+
+Spotted a vendor pricing change or metering tier update? Open a Pull Request in pricing-benchmarks with a reference link to the official vendor pricing page.
